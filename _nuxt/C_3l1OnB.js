@@ -1,0 +1,1 @@
+import{_,o as s,a as c,f as e,b as r,a7 as m,a8 as f,a9 as d}from"./SFAUIE54.js";import{_ as l}from"./CMPe2QRS.js";const i={},p={class:"main--area"};function u(o,h){const a=f,n=d,t=l;return s(),c("div",null,[e(a),r("main",p,[m(o.$slots,"default")]),e(n),e(t)])}const B=_(i,[["render",u]]);export{B as default};
