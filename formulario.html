@@ -96,11 +96,7 @@
                           </ul>
                         </li>
                         <li class="">
-                          <a aria-current="page" href="contact.html#" class="router-link-active router-link-exact-active">REGISTRARSE</a>
-                          <ul class="sub-menu">
-                            <li class=""><a href="team.html" class="">QUIENES SOMOS</a></li>
-                            <li class=""><a href="team-details.html" class="">REGÍSTRATE</a></li>
-                          </ul>
+                          <a aria-current="page" href="formulario.html" class="router-link-active router-link-exact-active">REGISTRARSE</a>
                         <li class="">
                           <a aria-current="page" href="contact.html#" class="router-link-active router-link-exact-active">News</a>
                           <ul class="sub-menu">
@@ -311,174 +307,177 @@
             </div>
           </section>
             <section class="contact-area">
-            <div class="container">
-                <div class="row justify-content-center">
-                
-                <!-- LADO IZQUIERDO (INFORMACIÓN DE ORIENTACIÓN) -->
-                <div class="col-lg-6 col-md-10">
-                    <div class="contact__content">
-                    <h2 class="overlay-title"><span>REGÍSTRATE</span></h2>
-                    <h2 class="title">INSTRUCCIONES DE REGISTRO</h2>
-                    <p>Por favor, completa el formulario con tus datos reales. Asegúrate de seguir las siguientes recomendaciones:</p>
-                    <ul class="list-wrap">
-                        <li><b>Nombres y Apellidos:</b> Escribir completos, sin caracteres especiales.</li>
-                        <li><b>DNI:</b> Ingresar 8 dígitos, sin espacios.</li>
-                        <li><b>Correo:</b> Usar tu correo institucional.</li>
-                        <li><b>Celular:</b> Número de 9 dígitos, sin espacios.</li>
-                        <li><b>Modalidad de depósito:</b> Selecciona si pagaste por Banco de la Nación o Billetera Digital.</li>
-                        <li><b>Voucher:</b> Si el pago fue en dos partes, separar con un guion (-). Ej: 123456-654321.</li>
-                        <li><b>Archivo:</b> Adjuntar el voucher en JPG, PNG o PDF (máx. 5MB).</li>
-                    </ul>
-                    <div class="footer-el-widget">
-                        <h4 class="title">Soporte</h4>
-                        <ul class="list-wrap">
-                        <li><a href="tel:+971333222557" rel="noopener noreferrer">+971 333 222 557</a></li>
-                        <li><a href="mailto:info@exemple.com" rel="noopener noreferrer">info@exemple.com</a></li>
-                        <li>New Central Park W7 Street, New York</li>
-                        </ul>
-                    </div>
-                    </div>
-                </div>
+                <div class="container">
+                    <div class="row justify-content-center">
 
-                <!-- LADO DERECHO (FORMULARIO) -->
-                <div class="col-lg-6 col-md-10">
-                    <div class="contact__form-wrap">
-                    <form id="registro-form">
-                        
-                        <!-- FILA 1: Nombres y Apellidos -->
-                        <div class="row">
-                            <div class="col-sm-4">
-                                <div class="input-grp">
-                                <input name="nombres" type="text" placeholder="nombres *" required style="text-transform: uppercase;">
-                                </div>
-                            </div>
-                            <div class="col-sm-4">
-                                <div class="input-grp">
-                                <input name="ap_paterno" type="text" placeholder="Ap_paterno *" required style="text-transform: uppercase;">
-                                </div>
-                            </div>
-                            <div class="col-sm-4">
-                                <div class="input-grp">
-                                <input name="ap_materno" type="text" placeholder="Ap_materno *" required style="text-transform: uppercase;">
+                        <!-- LADO IZQUIERDO (INFORMACIÓN DE ORIENTACIÓN) -->
+                        <div class="col-lg-6 col-md-10">
+                            <div class="contact__content">
+                                <h2 class="overlay-title"><span>REGÍSTRATE</span></h2>
+                                <h2 class="title">INSTRUCCIONES DE REGISTRO</h2>
+                                <p>Por favor, completa el formulario con tus datos reales. Asegúrate de seguir las siguientes recomendaciones:</p>
+                                <ul class="list-wrap">
+                                    <li><b>Nombres y Apellidos:</b> Escribir completos, sin caracteres especiales.</li>
+                                    <li><b>DNI:</b> Ingresar 8 dígitos, sin espacios.</li>
+                                    <li><b>Correo:</b> Usar tu correo institucional.</li>
+                                    <li><b>Celular:</b> Número de 9 dígitos, sin espacios.</li>
+                                    <li><b>Modalidad de depósito:</b> Selecciona si pagaste por Banco de la Nación o Billetera Digital.</li>
+                                    <li><b>Voucher:</b> Si el pago fue en dos partes, separar con un guion (-). Ej: 123456-654321.</li>
+                                    <li><b>Archivo:</b> Adjuntar el voucher en JPG, PNG o PDF (máx. 5MB).</li>
+                                </ul>
+
+                                <div class="footer-el-widget">
+                                    <h4 class="title">Soporte</h4>
+                                    <ul class="list-wrap">
+                                        <li><a href="tel:+971333222557" rel="noopener noreferrer">+971 333 222 557</a></li>
+                                        <li><a href="mailto:info@exemple.com" rel="noopener noreferrer">info@exemple.com</a></li>
+                                        <li>New Central Park W7 Street, New York</li>
+                                    </ul>
                                 </div>
                             </div>
                         </div>
 
+                        <!-- LADO DERECHO (FORMULARIO) -->
+                        <div class="col-lg-6 col-md-10">
+                            <div class="contact__form-wrap">
+                                <form id="registro-form">
 
-                        <!-- FILA 2: DNI, Correo y Confirmación -->
-                        <div class="row">
-                        <div class="col-sm-4">
-                            <div class="input-grp">
-                            <input name="dni" type="text" placeholder="DNI (8 dígitos) *" pattern="\d{8}" maxlength="8" required>
+                                    <!-- FILA 1: Nombres y Apellidos -->
+                                    <div class="row">
+                                        <div class="col-sm-4">
+                                            <div class="input-grp">
+                                                <input name="nombres" type="text" placeholder="Nombres *" required style="text-transform: uppercase;">
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-4">
+                                            <div class="input-grp">
+                                                <input name="ap_paterno" type="text" placeholder="Ap_paterno *" required style="text-transform: uppercase;">
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-4">
+                                            <div class="input-grp">
+                                                <input name="ap_materno" type="text" placeholder="Ap_materno *" required style="text-transform: uppercase;">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- FILA 2: DNI, Correo y Celular -->
+                                    <div class="row">
+                                        <div class="col-sm-4">
+                                            <div class="input-grp">
+                                                <input name="dni" type="text" placeholder="DNI (8 dígitos) *" pattern="\d{8}" maxlength="8" required>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-4">
+                                            <div class="input-grp">
+                                                <input name="correo" type="email" placeholder="Correo electrónico *" required>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-4">
+                                            <div class="input-grp">
+                                                <input name="celular" type="text" placeholder="Celular (9 dígitos) *" pattern="\d{9}" maxlength="9" required>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- FILA 3: Modalidad y opciones dinámicas -->
+                                    <div class="row">
+                                        <div class="col-sm-6">
+                                            <div class="input-grp">
+                                                <label>Modalidad de depósito *</label>
+                                                <select id="metodo" name="deposito" onchange="mostrarOpciones()" required>
+                                                    <option value="">-- Selecciona --</option>
+                                                    <option value="banco">Banco de la Nación</option>
+                                                    <option value="billetera">Billetera Digital</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-6">
+                                            <div class="input-grp">
+                                                <label>Método específico *</label>
+                                                <select id="opcion" name="opcion" required>
+                                                    <option value="">-- Selecciona primero una modalidad --</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- FILA 4: Tipo de inscripción -->
+                                    <div class="input-grp">
+                                        <label>Tipo de inscripción *</label>
+                                        <select id="inscripcion" name="inscripcion" onchange="mostrarCiclos()" required>
+                                            <option value="">-- Selecciona --</option>
+                                            <option value="pregrado-cert">Estudiantes pregrado - Certificado (S/. 35)</option>
+                                            <option value="pregrado-merch">Pregrado - Certificado + Merchandising (S/. 80)</option>
+                                            <option value="docente">Docentes UNDC - Certificado (S/. 35)</option>
+                                            <option value="posgrado">Posgrado - Certificado + Merchandising (S/. 120)</option>
+                                        </select>
+                                    </div>
+
+                                    <!-- FILA 5: Ciclos (solo para pregrado) -->
+                                    <div class="row" id="ciclo-container" style="display:none;">
+                                        <div class="col-sm-6">
+                                            <div class="input-grp">
+                                                <label>Ciclo *</label>
+                                                <select name="clasificacion">
+                                                    <option value="">Seleccionar ciclo...</option>
+                                                    <option value="ciclo1">CICLO I</option>
+                                                    <option value="ciclo2">CICLO II</option>
+                                                    <option value="ciclo3">CICLO III</option>
+                                                    <option value="ciclo4">CICLO IV</option>
+                                                    <option value="ciclo5">CICLO V</option>
+                                                    <option value="ciclo6">CICLO VI</option>
+                                                    <option value="ciclo7">CICLO VII</option>
+                                                    <option value="ciclo8">CICLO VIII</option>
+                                                    <option value="ciclo9">CICLO IX</option>
+                                                    <option value="ciclo10">CICLO X</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- FILA 6: Fecha de pago, Voucher y Archivo -->
+                                    <div class="row">
+                                        <div class="col-sm-6">
+                                            <div class="input-grp">
+                                                <label>Fecha de pago *</label>
+                                                <input name="fecha_pago" type="date" required>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-6">
+                                            <div class="input-grp">
+                                                <label>Voucher *</label>
+                                                <input name="voucher" type="text" placeholder="Código del voucher *" required>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-6">
+                                            <div class="input-grp">
+                                                <input name="archivo" type="file" accept=".jpg,.jpeg,.png,.pdf" required>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Checkbox de declaración -->
+                                    <div class="input-grp">
+                                        <label style="display: flex; align-items: center; cursor: pointer;">
+                                            <input type="checkbox" required style="margin-right: 8px;">
+                                            Declaro que los datos ingresados son reales, en caso de fraude se tomarán las medidas necesarias.
+                                        </label>
+                                    </div>
+
+                                    <!-- Botón de envío -->
+                                    <button type="submit" class="submit-btn">Registrar datos</button>
+
+                                </form>
+
+                                <p class="ajax-response"></p>
                             </div>
-                        </div>
-                        <div class="col-sm-4">
-                            <div class="input-grp">
-                            <input name="correo" type="email" placeholder="Correo electrónico *" required>
-                            </div>
-                        </div>
-                        <div class="col-sm-4">
-                            <div class="input-grp">
-                            <input name="celular" type="text" placeholder="Celular (9 dígitos) *" pattern="\d{9}" maxlength="9" required>
-                            </div>
-                        </div>
                         </div>
 
-                        <!-- FILA 4: Modalidad y opciones dinámicas -->
-                        <div class="row">
-                        <div class="col-sm-6">
-                            <div class="input-grp">
-                            <label>Modalidad de depósito *</label>
-                            <select id="metodo" name="deposito" onchange="mostrarOpciones()" required>
-                                <option value="">-- Selecciona --</option>
-                                <option value="banco">Banco de la Nación</option>
-                                <option value="billetera">Billetera Digital</option>
-                            </select>
-                            </div>
-                        </div>
-                        <div class="col-sm-6">
-                            <div class="input-grp">
-                            <label>Método específico *</label>
-                            <select id="opcion" name="opcion" required>
-                                <option value="">-- Selecciona primero una modalidad --</option>
-                            </select>
-                            </div>
-                        </div>
-                        </div>
-
-                        <!-- FILA 5: Tipo de inscripción -->
-                        <div class="input-grp">
-                        <label>Tipo de inscripción *</label>
-                        <select id="inscripcion" name="inscripcion" onchange="mostrarCiclos()" required>
-                            <option value="">-- Selecciona --</option>
-                            <option value="pregrado-cert">Estudiantes pregrado - Certificado (S/. 35)</option>
-                            <option value="pregrado-merch">Pregrado - Certificado + Merchandising (S/. 80)</option>
-                            <option value="docente">Docentes UNDC - Certificado (S/. 35)</option>
-                            <option value="posgrado">Posgrado - Certificado + Merchandising (S/. 120)</option>
-                        </select>
-                        </div>
-
-                        <!-- FILA 6: Ciclos (solo para pregrado) y Fecha -->
-                        <div class="row" id="ciclo-container" style="display:none;">
-                        <div class="col-sm-6">
-                            <div class="input-grp">
-                            <label>Ciclo *</label>
-                            <select name="clasificacion">
-                                <option value="">Seleccionar ciclo...</option>
-                                <option value="ciclo1">CICLO I</option>
-                                <option value="ciclo2">CICLO II</option>
-                                <option value="ciclo3">CICLO III</option>
-                                <option value="ciclo4">CICLO IV</option>
-                                <option value="ciclo5">CICLO V</option>
-                                <option value="ciclo6">CICLO VI</option>
-                                <option value="ciclo7">CICLO VII</option>
-                                <option value="ciclo8">CICLO VIII</option>
-                                <option value="ciclo9">CICLO IX</option>
-                                <option value="ciclo10">CICLO X</option>
-                            </select>
-                            </div>
-                        </div>
-                        <div class="col-sm-6">
-                            <div class="input-grp">
-                            <label>Fecha de pago *</label>
-                            <input name="fecha_pago" type="date" required>
-                            </div>
-                        </div>
-                        </div>
-
-                        <!-- FILA 7: Voucher y archivo -->
-                        <div class="row">
-                        <div class="col-sm-6">
-                            <div class="input-grp">
-                            <input name="voucher" type="text" placeholder="Código del voucher *" required>
-                            </div>
-                        </div>
-                        <div class="col-sm-6">
-                            <div class="input-grp">
-                            <input name="archivo" type="file" accept=".jpg,.jpeg,.png,.pdf" required>
-                            </div>
-                        </div>
-                        </div>
-
-                        <!-- Checkbox -->
-                        <div class="input-grp">
-                        <label style="display: flex; align-items: center; cursor: pointer;">
-                            <input type="checkbox" required style="margin-right: 8px;">
-                            Declaro que los datos ingresados son reales, en caso de fraude se tomarán las medidas necesarias.
-                        </label>
-                        </div>
-
-                        <!-- Botón -->
-                        <button type="submit" class="submit-btn">Registrar datos</button>
-                    </form>
-
-                    <p class="ajax-response"></p>
                     </div>
                 </div>
-
-                </div>
-            </div>
             </section>
+
 
 
             <!-- JS para opciones dinámicas -->
